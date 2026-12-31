@@ -1,0 +1,362 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+.main {
+    background-image: url(assets/Img/bgi.jpg);
+    height: 100vh;
+    position: relative;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* object-fit: cover; */
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    max-width: 81vw;
+    height: 85px;
+    align-items: center;
+    margin: auto;
+    position: relative;
+    z-index: 1;
+
+
+}
+
+.main nav span img {
+    /* background-color: black; */
+    height: 40px;
+    margin: 10px;
+    /* position: absolute;
+    z-index: 1; */
+
+}
+
+.main .box {
+    height: 100vh;
+    width: 100%;
+    opacity: 0.8;
+    background-color: black;
+    position: absolute;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+
+
+}
+
+.main nav .but {
+    display: flex;
+    gap: 5px;
+}
+
+.but {
+    font-weight: bold;
+}
+
+.but select {
+    background-image: url(assets/Img/lang_logo.png);
+    background-color: white;
+}
+
+.but select {
+    padding: 4px 30px;
+    border-radius: 5px;
+    background-color: black;
+    color: white;
+
+}
+
+.but .b2 {
+    padding: 6px 10px;
+    border-radius: 5px;
+    color: white;
+    background-color: red;
+}
+
+.text {
+    font-family: "Martel Sans", sans-serif;
+    display: flex;
+    color: white;
+    line-height: 1.2;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    height: 90%;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.text>span:first-child {
+    font-size: 55px;
+    font-weight: 750;
+}
+
+.text>span:nth-child(2) {
+    font-size: 55px;
+    font-weight: 750;
+}
+
+.text>span:nth-child(3) {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 4.0;
+}
+
+.text>span:nth-child(4) {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 3;
+}
+
+.text div :first-child {
+    height: 41px;
+    width: 28vw;
+    background-color: rgb(23, 23, 23, 0.2);
+    border: 1px solid white;
+    border-radius: 4px;
+    padding: 5px 8px;
+    color: white;
+}
+
+.text div button {
+    height: 52px;
+    width: 220px;
+    border: 1px solid rgba(252, 250, 250);
+    border-radius: 4px;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    font-size: large;
+    padding: 1px 0px 1px 10px;
+}
+
+.text .in {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.sepration {
+    height: 6px;
+    background-color: gray;
+}
+
+.s1 {
+    overflow: hidden;
+}
+
+.s2 {
+    height: 70vh;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: space-evenly;
+    overflow: hidden;
+
+}
+
+.s2 .f1 {
+    color: white;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}
+
+.s2 img {
+    height: 175px;
+    margin: 10px;
+}
+
+.im {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.s2 .f1>span:first-child {
+    font-weight: 900;
+    font-size: xx-large;
+    line-height: 2.4;
+}
+
+.sq {
+    height: 100vh;
+    background-color: black;
+    color: white;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.sq h2 {
+    padding: 26px;
+    font-size: xx-large;
+}
+
+.sq .qbox {
+    height: 12vh;
+    width: 70vw;
+    display: flex;
+    font-size: larger;
+    justify-content: space-between;
+    padding: 0px 15px 0px 15px;
+    margin: auto;
+    background-color: #2b2a2a;
+    align-items: center;
+    text-align: center;
+    border-radius: 5px;
+    margin-bottom: 10px;
+
+
+}
+
+.qbox:hover {
+    background-color: #3a3939;
+    cursor: pointer;
+}
+
+footer {
+    background-color: black;
+    height: 60vh;
+    align-items: center;
+}
+
+.li {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    background-color: black;
+    max-width: 60vw;
+    gap: 30px;
+    margin: auto;
+    line-height: 40px;
+    position: relative;
+    top: 70px;
+}
+
+.li a {
+    color: white;
+    font-size: 14px;
+}
+
+footer .fd {
+    position: relative;
+    top: 60px;
+    color: white;
+    max-width: 60vw;
+    margin: auto;
+}
+
+
+@media screen and (max-width: 665px) {
+
+
+    .text div :first-child {
+        height: 45px;
+        width: 40vw;
+        background-color: rgb(23, 23, 23, 0.2);
+        border: 1px solid white;
+        border-radius: 4px;
+        padding: 5px 8px;
+        color: white;
+    }
+
+    .text .in {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .s2 {
+        height: 70vh;
+        width: 100%;
+        background-color: black;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+
+    }
+
+    .sq .qbox {
+        height: 10vh;
+        width: 78vw;
+        display: flex;
+        font-size: larger;
+        justify-content: space-between;
+        padding: 0px 15px 0px 15px;
+        margin: auto;
+        background-color: #2b2a2a;
+        align-items: center;
+        text-align: center;
+        border-radius: 5px;
+        margin-bottom: 10px;
+
+    }
+
+    .qbox:hover {
+        background-color: #3a3939;
+        cursor: pointer;
+    }
+
+    footer {
+        background-color: black;
+        height: 85vh;
+        align-items: center;
+    }
+
+
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr ;
+        background-color: black;
+        max-width: 60vw;
+        gap: 30px;
+        margin: auto;
+        line-height: 40px;
+        position: relative;
+        top: 70px;
+    }
+
+}
+
+
+
+
+/* .text .p1 p {
+    font-size: x-large;
+    padding: 5px;
+} */
+
+/* .text span {
+    color: white;
+    text-align: center;
+    font-size: x-large;
+} */
+
+/* 
+main .box h2{
+    background-color: white;
+} */
